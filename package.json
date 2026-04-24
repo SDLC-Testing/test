@@ -4,7 +4,7 @@
   "scripts": {
     "test": "jest",
     "lint": "echo 'No linter configured yet'",
-    "build": "echo 'Build complete' && mkdir -p dist && cp src/index.js dist/"
+    "build": "echo 'Build complete' && if not exist dist mkdir dist && copy src\\index.js dist\\"
   },
   "devDependencies": {
     "jest": "^29.0.0"
